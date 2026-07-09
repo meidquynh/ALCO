@@ -1,0 +1,8 @@
+.Rproj.user/
+.RData
+.Rhistory
+*.xlsx
+combined_data.rds
+hic.rds
+test/
+cur_data/
